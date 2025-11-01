@@ -1,0 +1,41 @@
+:root {
+  --pink-bg:#ffe6ec; --pink-card:#ffd0db; --border:rgba(0,0,0,.15); --muted:#666;
+}
+
+* { box-sizing:border-box; }
+
+body { margin:0; font-family: system-ui, -apple-system, Arial; background:var(--pink-bg); }
+
+.container { max-width: 420px; margin: 0 auto; padding: 16px; }
+
+h1 { font-family: Georgia, serif; font-size: 40px; margin: 0 0 8px; }
+
+.subtitle { color: var(--muted); font-size: 14px; margin: 4px 0 16px; }
+
+.card { background: var(--pink-card); border:1px solid var(--border); border-radius:16px; padding:16px; }
+
+.row { display:flex; align-items:center; gap:8px; }
+
+.row-between { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+
+.input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:10px; background:#fff7fa; }
+
+.btn { padding:10px 14px; border-radius:12px; border:1px solid rgba(0,0,0,.25); background:#ff7aa5; cursor:pointer; }
+
+.btn-outline { background:transparent; }
+
+.btn-danger { background:#ff7a7a; }
+
+.list { list-style:none; padding:0; margin:0; }
+
+.list-item { display:flex; justify-content:space-between; align-items:center; background:#fff7fa; border:1px solid var(--border); border-radius:12px; padding:10px 12px; }
+
+.list-item + .list-item { margin-top:8px; }
+
+.line-through { text-decoration: line-through; color: var(--muted); }
+
+.link { text-decoration: underline; color: #000; }
+
+.avatars { display:flex; gap:6px; font-size:22px; }
+
+.empty { text-align:center; color: var(--muted); padding: 12px 0; }
